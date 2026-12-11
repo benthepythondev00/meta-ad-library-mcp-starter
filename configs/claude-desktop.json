@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meta-ad-library": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://whop-ad-radar.listingrail.com/mcp"]
+    }
+  }
+}

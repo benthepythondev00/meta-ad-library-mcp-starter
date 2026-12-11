@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "meta-ad-library": {
+      "type": "http",
+      "url": "https://whop-ad-radar.listingrail.com/mcp"
+    }
+  }
+}

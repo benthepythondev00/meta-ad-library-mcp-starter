@@ -1,0 +1,33 @@
+{
+  "source": "Meta Public Ad Library (US active ads, refreshed daily)",
+  "niches": [
+    {
+      "niche": "trading course",
+      "slug": "trading-course",
+      "active_ads": 160,
+      "new_today": 1,
+      "running_7_plus": 149,
+      "running_30_plus": 95,
+      "last_seen": "2026-12-11T04:48:58+00:00"
+    },
+    {
+      "niche": "skincare",
+      "slug": "skincare",
+      "active_ads": 160,
+      "new_today": 0,
+      "running_7_plus": 155,
+      "running_30_plus": 125,
+      "last_seen": "2026-12-11T04:48:59+00:00"
+    },
+    {
+      "niche": "ergonomic chair",
+      "slug": "ergonomic-chair",
+      "active_ads": 145,
+      "new_today": 0,
+      "running_7_plus": 145,
+      "running_30_plus": 139,
+      "last_seen": "2026-12-11T04:49:01+00:00"
+    }
+  ],
+  "custom_monitoring": "Watch up to 25 custom keywords or competitor Facebook Page IDs with daily Whop new-ad alerts and CSV export (Free: 3 watches; Pro: $29/mo, 7-day free trial, no card): https://whop.com/apps/app_rcQjQG3OYTlpqv/"
+}
